@@ -5,7 +5,7 @@
   <img alt="Apps for paperwork, money and exams. Behind the words: windows of Listo, Clevvo and CFA Level I Studio." src="img/header-light.webp" width="100%">
 </picture></p>
 
-I’m Doniyor. I build web and desktop apps, mostly for documents and finance. You can open most of them in the browser without an account.
+I’m Doniyor. I work in corporate banking, and before that I worked in currency control, settlements and finance. I automated much of the routine there with Python, VBA and Power BI. The apps below are my own projects, and you can open most of them in the browser without an account.
 
 ### [Listo](https://openlisto.com/)
 
